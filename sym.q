@@ -1,3 +1,4 @@
+//new comment
 // schema.q
 // Quote Table Schema
 quote:([]time:`timestamp$();sym:`symbol$();bid:`float$();ask:`float$();bsize:`long$();asize:`long$());
